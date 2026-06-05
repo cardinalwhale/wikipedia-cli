@@ -8,7 +8,7 @@ You can view the summary and the full text of the article, or view the number of
 
 ```
 git clone https://github.com/cardinalwhale/wikipedia-cli.git
-pip install climage PIL wikipediapi
+pip install climage PIL wikipediaapi
 cd wikipedia-cli
 python main.py
 ```
