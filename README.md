@@ -6,7 +6,9 @@ You can view the summary and the full text of the article, or view the number of
 
 # Usage:
 
-`git clone https://github.com/cardinalwhale/wikipedia-cli.git`
-`pip install climage PIL wikipediapi`
-`cd wikipedia-cli`
-`python main.py`
+```
+git clone https://github.com/cardinalwhale/wikipedia-cli.git
+pip install climage PIL wikipediapi
+cd wikipedia-cli
+python main.py
+```
