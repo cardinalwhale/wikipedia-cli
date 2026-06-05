@@ -47,11 +47,15 @@ while True:
             print(f"Summary: {page.summary}")
             f_text = input("Do you want to read the full text? (y/n)")
             if f_text == "y":
-                start = 0
-                end = 100
-                print(page.text[start:end])
+                print(page.text)
                 print("\nExiting utility. Goodbye!")
                 sys.exit(0)
+            elif f_text == "n":
+                try:
+                    num_of_lines = int(input("Please enter the number of lines that you want to read:"))
+                    print(page.text[0:num_of_lines*80])
+                except ValueError:
+                    print("You have to enter the number of lines. Please try again.")
             else:
                 print("Please enter the correct symbol and try again.")
         else:
