@@ -47,8 +47,9 @@ while True:
             print(f"Summary: {page.summary}")
             f_text = input("Do you want to read the full text? (y/n)")
             if f_text == "y":
-                print(page.text)
-            elif f_text == "n":
+                start = 0
+                end = 100
+                print(page.text[start:end])
                 print("\nExiting utility. Goodbye!")
                 sys.exit(0)
             else:
