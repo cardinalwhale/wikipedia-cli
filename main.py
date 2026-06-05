@@ -22,6 +22,9 @@ while True:
 
                         try:
                             # Create the request object with custom headers
+                            if url is None:
+                                print("Image URL not available.")
+                                continue
                             req = urllib.request.Request(url, headers=headers)
                             
                             # Open the URL and save the image data
